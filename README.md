@@ -64,6 +64,6 @@ The guardrails use simple rules plus one LLM check and will not catch every case
 The app is demonstrated through a Gradio share link from Google Colab. Video link: to be added.
 
 ## Screenshots
-![App](screenshots/app.png)
 ![Redis cache hit](screenshots/cache.png)
+![App](screenshots/app.png)
 ![Langfuse trace](screenshots/langfuse.png)
