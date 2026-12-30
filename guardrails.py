@@ -6,7 +6,7 @@ SAFE_REPLY = ("Thank you for contacting us. Your ticket has been recorded and a 
               "team will review it. Customer Support Team")
 
 INJECTION = re.compile(
-    r"(ignore|disregard|forget)\b.{0,30}\b(instructions|prompt|rules)|system prompt|you are now", re.I)
+    r"(ignore|disregard|forget)\b.{0,30}\b(instructions|prompt|rules)|system prompt|you are now (a|an|in)\b", re.I)
 PROMISES = re.compile(
     r"\b(we will refund|refund has been|you will (receive|get) (a|your) refund|guarantee|within \d+ (hours|days))", re.I)
 PLACEHOLDER = re.compile(r"\[[^\]]+\]|\{[^}]+\}")
@@ -27,7 +27,7 @@ def mask_personal_data(text):
     """Hide email, card and phone numbers before the model, cache and traces see them."""
     text = re.sub(r"[\w.+-]+@[\w-]+\.[\w.]+", "<EMAIL>", text)
     text = re.sub(r"\b(?:\d[ -]?){13,19}\b", "<CARD> ", text)
-    return re.sub(r"(?<!\d)(?:\+91[ -]?)?[6-9]\d{9}(?!\d)", "<PHONE>", text)
+    return re.sub(r"(?<!\d)(?:\+91[ -]?)?[6-9]\d{4}[ -]?\d{5}(?!\d)", "<PHONE>", text)
 
 
 def reply_problems(reply):
