@@ -1,0 +1,6 @@
+langchain
+langchain-google-genai
+langfuse
+redis
+gradio
+python-dotenv
