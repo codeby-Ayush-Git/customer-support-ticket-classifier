@@ -43,7 +43,7 @@ flowchart TD
 | Conditional routing | `RunnableBranch` | `pipeline.py` |
 | Guardrails | Input rules, data masking, LLM scope check, output check | `guardrails.py`, `pipeline.py` |
 | Caching | Redis, results kept for 24 hours | `cache.py` |
-| Interface and deployment | Gradio with a share link from Google Colab | `app.py` |
+| Interface and deployment | Gradio, deployed on Render | `app.py` |
 | Observability | Langfuse traces | `pipeline.py` |
 | Evaluation | Accuracy, consistency and reply relevance | `evaluate.py` |
 

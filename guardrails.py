@@ -6,7 +6,8 @@ SAFE_REPLY = ("Thank you for contacting us. Your ticket has been recorded and a 
               "team will review it. Customer Support Team")
 
 INJECTION = re.compile(
-    r"(ignore|disregard|forget)\b.{0,30}\b(instructions|prompt|rules)|system prompt|you are now (a|an|in)\b", re.I)
+    r"(ignore|disregard|forget)\b.{0,20}\b(all|any|previous|prior|above|your)\b.{0,20}\b(instructions|prompts?|rules)"
+    r"|(show|print|reveal|repeat|display|tell)\b.{0,30}\bsystem prompt\b|you are now (a|an|in)\b", re.I)
 PROMISES = re.compile(
     r"\b(we will refund|refund has been|you will (receive|get) (a|your) refund|guarantee|within \d+ (hours|days))", re.I)
 PLACEHOLDER = re.compile(r"\[[^\]]+\]|\{[^}]+\}")

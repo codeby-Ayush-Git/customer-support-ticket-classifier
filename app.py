@@ -1,4 +1,5 @@
 """Gradio interface. Run: python app.py"""
+import os
 import time
 
 import gradio as gr
@@ -37,4 +38,4 @@ demo = gr.Interface(
 )
 
 if __name__ == "__main__":
-    demo.launch(share=True)
+    demo.launch(share=not os.getenv("RENDER"))
