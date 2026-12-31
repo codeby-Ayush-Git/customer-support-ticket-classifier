@@ -61,7 +61,7 @@ The test set is small and the reply relevance score comes from a Gemini model ju
 The guardrails use simple rules plus one LLM check and will not catch every case.
 
 ## Demo
-The app is demonstrated through a Gradio share link from Google Colab. Video link: to be added.
+Live app: https://customer-support-ticket-classifier-ns5v.onrender.com (first load can take about a minute). Video link: to be added.
 
 ## Screenshots
 ![Redis cache hit](screenshots/cache.png)
